@@ -1,0 +1,9 @@
+streamlit>=1.40
+pandas>=2.2
+numpy>=1.26
+pyarrow>=14
+altair>=5
+scikit-learn==1.8.0
+joblib>=1.4
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
